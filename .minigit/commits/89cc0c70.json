@@ -1,0 +1,9 @@
+{
+  "id": "89cc0c70",
+  "mensaje": "segunda modificacion commit",
+  "fecha": "2025-11-23 00:49:10",
+  "archivos": {
+    "archivo1.txt": "archivo1.txt_89cc0c70.txt",
+    "archivo2.txt": "archivo2.txt_89cc0c70.txt"
+  }
+}
